@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+}
+
+#nav {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 40px;
+    padding-right: 50px;
+    font-weight: 600;
+}
+
+#nav h4 {
+    font-size: 20px;
+
+}
+
+#nav i {
+    font-size: 20px;
+    color: white;
+    background-color: black;
+    border-radius: 50%;
+    padding: 10px;
+    font-weight: 500;
+}
+
+#center {
+    width: 100%;
+    padding: 5px 80px;
+    /* background-color: red; */
+}
+
+#center h1 {
+    font-size: 70px;
+    line-height: 80px;
+    font-weight: 500;
+}
+
+#center-in {
+    /* background-color: red; */
+    height: 150px;
+    width: 100%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#center-in p {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 25px;
+}
+
+#right {
+    width: 20%;
+}
+
+.elem {
+    padding: 10px 0px;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.elem i {
+    font-size: 25px;
+    font-weight: 400;
+    opacity: 0;
+}
+
+.elem a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.elem:hover i {
+    opacity: 1;
+}
+
+.elem:hover a {
+    text-decoration: underline;
+}
+
+#bottom {
+    width: 100%;
+    height: 50%;
+    background-image: url(https://images.unsplash.com/photo-1617551307578-7f5160d6615e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center 20%;
+    ;
+}
